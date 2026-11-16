@@ -803,32 +803,6 @@
     ]
   },
   {
-    "tblPointOfInterestID": 6192,
-    "tblPointOfInterestName": "Leon Westmaas Advies,  de Financieringsregisseur",
-    "tblPointOfInterestCoordinateRetrievedLong": 4.6489247,
-    "tblPointOfInterestCoordinateRetrievedLat": 51.573068,
-    "details": {
-      "tblPointOfInterestID": 6192,
-      "tblPointOfInterestName": "Leon Westmaas Advies,  de Financieringsregisseur",
-      "tblPointOfInterestStreet": "Appelvink",
-      "tblPointOfInterestNumber": 5,
-      "tblPointOfInterestNumberAddition": null,
-      "tblPointOfInterestPostalCode": "4872 MT",
-      "tblPointOfInterestCity": "Etten-Leur",
-      "country": "Nederland",
-      "tblPointOfInterestTelephone": "0613384886",
-      "tblPointOfInterestWebsite": "http://www.definancieringsregisseur.nl",
-      "tblPointOfInterestEmail": "leon@definancieringsregisseur.nl"
-    },
-    "advisors": [
-      {
-        "tblPointOfInterestID": 6192,
-        "tblPersonID": 958950,
-        "tblPersonName": "L.D.J. Westmaas"
-      }
-    ]
-  },
-  {
     "tblPointOfInterestID": 6217,
     "tblPointOfInterestName": "Ventus Advies",
     "tblPointOfInterestCoordinateRetrievedLong": 5.8345193,
