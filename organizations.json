@@ -1569,5 +1569,31 @@
         "tblPersonName": "SJ Eskes"
       }
     ]
+  },
+  {
+    "tblPointOfInterestID": 16128,
+    "tblPointOfInterestName": "MKB Finance Pro",
+    "tblPointOfInterestCoordinateRetrievedLong": 5.5888908,
+    "tblPointOfInterestCoordinateRetrievedLat": 51.9741692,
+    "details": {
+      "tblPointOfInterestID": 16128,
+      "tblPointOfInterestName": "MKB Finance Pro",
+      "tblPointOfInterestStreet": "Hogesteeg",
+      "tblPointOfInterestNumber": 5,
+      "tblPointOfInterestNumberAddition": "A",
+      "tblPointOfInterestPostalCode": "3911vt",
+      "tblPointOfInterestCity": "rhenen",
+      "country": "Nederland",
+      "tblPointOfInterestTelephone": "06-42086563",
+      "tblPointOfInterestWebsite": "http://mkbfinancepro.nl",
+      "tblPointOfInterestEmail": "minko@mkbfinancepro.nl"
+    },
+    "advisors": [
+      {
+        "tblPointOfInterestID": 16128,
+        "tblPersonID": 1430530,
+        "tblPersonName": "M A Garson"
+      }
+    ]
   }
 ]
