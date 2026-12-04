@@ -1519,32 +1519,6 @@
     ]
   },
   {
-    "tblPointOfInterestID": 12957,
-    "tblPointOfInterestName": "Moore MKW Corporate Finance",
-    "tblPointOfInterestCoordinateRetrievedLong": 6.1239292,
-    "tblPointOfInterestCoordinateRetrievedLat": 52.5083891,
-    "details": {
-      "tblPointOfInterestID": 12957,
-      "tblPointOfInterestName": "Moore MKW Corporate Finance",
-      "tblPointOfInterestStreet": "Dokter van Deenweg",
-      "tblPointOfInterestNumber": 120,
-      "tblPointOfInterestNumberAddition": null,
-      "tblPointOfInterestPostalCode": "8025 BN",
-      "tblPointOfInterestCity": "Zwolle",
-      "country": "Nederland",
-      "tblPointOfInterestTelephone": "0611497028",
-      "tblPointOfInterestWebsite": "https://moore-mkw.nl/",
-      "tblPointOfInterestEmail": "alrik.baltus@moore-mkw.nl"
-    },
-    "advisors": [
-      {
-        "tblPointOfInterestID": 12957,
-        "tblPersonID": 1365374,
-        "tblPersonName": "A.J.H. Baltus"
-      }
-    ]
-  },
-  {
     "tblPointOfInterestID": 13121,
     "tblPointOfInterestName": "Hoekstra Assurantie & Makelaardij B.V.",
     "tblPointOfInterestCoordinateRetrievedLong": 5.5960112,
