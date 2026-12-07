@@ -1042,32 +1042,6 @@
     ]
   },
   {
-    "tblPointOfInterestID": 7087,
-    "tblPointOfInterestName": "Rudy Groeneveld Financieringsspecialist & Financieringsmanagement",
-    "tblPointOfInterestCoordinateRetrievedLong": 6.9247876,
-    "tblPointOfInterestCoordinateRetrievedLat": 52.4336705,
-    "details": {
-      "tblPointOfInterestID": 7087,
-      "tblPointOfInterestName": "Rudy Groeneveld Financieringsspecialist & Financieringsmanagement",
-      "tblPointOfInterestStreet": "Laagsestraat",
-      "tblPointOfInterestNumber": 72,
-      "tblPointOfInterestNumberAddition": "A",
-      "tblPointOfInterestPostalCode": "7637 PC",
-      "tblPointOfInterestCity": "Oud Ootmarsum",
-      "country": "Nederland",
-      "tblPointOfInterestTelephone": "0646799934",
-      "tblPointOfInterestWebsite": "https://www.rudygroeneveld.com",
-      "tblPointOfInterestEmail": "info@rudygroeneveld.nl"
-    },
-    "advisors": [
-      {
-        "tblPointOfInterestID": 7087,
-        "tblPersonID": 1107081,
-        "tblPersonName": "R.F.M. Groeneveld"
-      }
-    ]
-  },
-  {
     "tblPointOfInterestID": 7109,
     "tblPointOfInterestName": "Bol Corporate Finance B.V.",
     "tblPointOfInterestCoordinateRetrievedLong": 5.937631,
