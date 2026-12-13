@@ -280,32 +280,6 @@
     ]
   },
   {
-    "tblPointOfInterestID": 6026,
-    "tblPointOfInterestName": "NLInvesteert Veluwe",
-    "tblPointOfInterestCoordinateRetrievedLong": 5.6006018,
-    "tblPointOfInterestCoordinateRetrievedLat": 52.1604346,
-    "details": {
-      "tblPointOfInterestID": 6026,
-      "tblPointOfInterestName": "NLInvesteert Veluwe",
-      "tblPointOfInterestStreet": "Stationsweg",
-      "tblPointOfInterestNumber": 183,
-      "tblPointOfInterestNumberAddition": "B",
-      "tblPointOfInterestPostalCode": "3771VG",
-      "tblPointOfInterestCity": "Barneveld",
-      "country": "Nederland",
-      "tblPointOfInterestTelephone": "085-4018705",
-      "tblPointOfInterestWebsite": "http://www.nlinvesteert.nl",
-      "tblPointOfInterestEmail": "info@nlinvesteert.nl"
-    },
-    "advisors": [
-      {
-        "tblPointOfInterestID": 6026,
-        "tblPersonID": 976680,
-        "tblPersonName": "N Valente"
-      }
-    ]
-  },
-  {
     "tblPointOfInterestID": 6035,
     "tblPointOfInterestName": "Credion Haarlemmermeer en Schiphol",
     "tblPointOfInterestCoordinateRetrievedLong": 4.7103248,
@@ -406,11 +380,6 @@
         "tblPointOfInterestID": 6049,
         "tblPersonID": 950921,
         "tblPersonName": "J.J. van Dienst"
-      },
-      {
-        "tblPointOfInterestID": 6049,
-        "tblPersonID": 976687,
-        "tblPersonName": "Dick de Jong"
       }
     ]
   },
@@ -437,11 +406,6 @@
         "tblPointOfInterestID": 6050,
         "tblPersonID": 950921,
         "tblPersonName": "J.J. van Dienst"
-      },
-      {
-        "tblPointOfInterestID": 6050,
-        "tblPersonID": 976687,
-        "tblPersonName": "Dick de Jong"
       },
       {
         "tblPointOfInterestID": 6050,
@@ -768,32 +732,6 @@
         "tblPointOfInterestID": 6141,
         "tblPersonID": 961759,
         "tblPersonName": "W.J. Mol"
-      }
-    ]
-  },
-  {
-    "tblPointOfInterestID": 6217,
-    "tblPointOfInterestName": "Ventus Advies",
-    "tblPointOfInterestCoordinateRetrievedLong": 5.8345193,
-    "tblPointOfInterestCoordinateRetrievedLat": 52.4492631,
-    "details": {
-      "tblPointOfInterestID": 6217,
-      "tblPointOfInterestName": "Ventus Advies",
-      "tblPointOfInterestStreet": "Postbus",
-      "tblPointOfInterestNumber": 40,
-      "tblPointOfInterestNumberAddition": null,
-      "tblPointOfInterestPostalCode": "8080 AA",
-      "tblPointOfInterestCity": "Elburg",
-      "country": "Nederland",
-      "tblPointOfInterestTelephone": "085 047 94 27",
-      "tblPointOfInterestWebsite": "http://www.ventusadvies.nl",
-      "tblPointOfInterestEmail": "info@ventusadvies.nl"
-    },
-    "advisors": [
-      {
-        "tblPointOfInterestID": 6217,
-        "tblPersonID": 962026,
-        "tblPersonName": "G. van 't Veen"
       }
     ]
   },
